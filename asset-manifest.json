@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/book-writing-app/static/css/main.e6c13ad2.css",
+    "main.js": "/book-writing-app/static/js/main.f8cdd27a.js",
+    "static/js/453.326d752d.chunk.js": "/book-writing-app/static/js/453.326d752d.chunk.js",
+    "index.html": "/book-writing-app/index.html",
+    "main.e6c13ad2.css.map": "/book-writing-app/static/css/main.e6c13ad2.css.map",
+    "main.f8cdd27a.js.map": "/book-writing-app/static/js/main.f8cdd27a.js.map",
+    "453.326d752d.chunk.js.map": "/book-writing-app/static/js/453.326d752d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f8cdd27a.js"
+  ]
+}
