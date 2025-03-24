@@ -1,0 +1,30 @@
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+    padding: 16px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.card-body {
+    padding: 16px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.card-footer {
+    padding: 16px;
+    border-top: 1px solid #e0e0e0;
+    text-align: right;
+}
